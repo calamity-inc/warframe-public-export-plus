@@ -3008,6 +3008,15 @@
         "platinumCost": 0,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/Items/Emotes/DuelistEmote": {
+        "name": "/Lotus/Language/Emotes/DuelistEmoteName",
+        "description": "/Lotus/Language/Emotes/DuelistEmoteDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Emotes/DuelistEmote.png",
+        "base": "/Lotus/Types/Items/Emotes/Emote",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 25
+    },
     "/Lotus/Types/Items/Emotes/FarewellEmote": {
         "name": "/Lotus/Language/Emotes/FarewellEmoteName",
         "description": "/Lotus/Language/Emotes/KataEmoteDesc",
@@ -3821,6 +3830,17 @@
         "platinumCost": 0,
         "titleTag": "/Lotus/Language/Titles/TitleVolt"
     },
+    "/Lotus/Types/Items/Titles/RoatheTitles/BansheeDeluxeTitle": {
+        "name": "/Lotus/Language/Titles/BansheeDeluxeTitle_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/BansheeDeluxeTitle"
+    },
     "/Lotus/Types/Items/Titles/RoatheTitles/BaruukTitle": {
         "name": "/Lotus/Language/Titles/BaruukTitle_MarketTitle",
         "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
@@ -3844,7 +3864,7 @@
         "titleTag": "/Lotus/Language/Titles/FrostTitle"
     },
     "/Lotus/Types/Items/Titles/RoatheTitles/FrumentariusTitle": {
-        "name": "/Lotus/Language/Titles/Frumentarius_MarketTitle",
+        "name": "/Lotus/Language/Titles/FrumentariusTitle_MarketTitle",
         "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
         "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
         "base": "/Lotus/Types/Items/TitleItem",
@@ -3875,6 +3895,17 @@
         "platinumCost": 0,
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/NyxTitle"
+    },
+    "/Lotus/Types/Items/Titles/RoatheTitles/QorvexDeluxeTitle": {
+        "name": "/Lotus/Language/Titles/QorvexDeluxeTitle_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/QorvexDeluxeTitle"
     },
     "/Lotus/Types/Items/Titles/RoatheTitles/TitleArgon": {
         "name": "/Lotus/Language/Titles/TitleArgonDesc",
@@ -4449,6 +4480,17 @@
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/AirHunter"
     },
+    "/Lotus/Types/Items/Titles/AllLegacyTrialsTitle": {
+        "name": "/Lotus/Language/Titles/AllLegacyTrials_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/AllLegacyTrials"
+    },
     "/Lotus/Types/Items/Titles/AmirCampaignAnnoyTitle": {
         "name": "/Lotus/Language/Titles/GenericTitle_MarketTitle",
         "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
@@ -4559,6 +4601,17 @@
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/TitleCephalonSuda"
     },
+    "/Lotus/Types/Items/Titles/CitrinePrimeTitle": {
+        "name": "/Lotus/Language/Titles/GenericTitle_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/CitrinePrime"
+    },
     "/Lotus/Types/Items/Titles/ClemTitle": {
         "name": "/Lotus/Language/Titles/GenericTitle_MarketTitle",
         "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
@@ -4657,6 +4710,17 @@
         "platinumCost": 0,
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/CompleteETAMaxTitle"
+    },
+    "/Lotus/Types/Items/Titles/ConqueraTitle": {
+        "name": "/Lotus/Language/Titles/ConqueraTitle_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/ConqueraTitle"
     },
     "/Lotus/Types/Items/Titles/DanteDescendiaTitle": {
         "name": "/Lotus/Language/Titles/GenericTitle_MarketTitle",
@@ -4844,6 +4908,17 @@
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/EidolonHunterTitle"
     },
+    "/Lotus/Types/Items/Titles/EvilBaroTitle": {
+        "name": "/Lotus/Language/Titles/EvilBaroTitle_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/EvilBaroTitle"
+    },
     "/Lotus/Types/Items/Titles/FisherTitle": {
         "name": "/Lotus/Language/Titles/GenericTitle_MarketTitle",
         "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
@@ -4954,6 +5029,39 @@
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/FromOnHigh"
     },
+    "/Lotus/Types/Items/Titles/GolemTrialsTitle": {
+        "name": "/Lotus/Language/Titles/GolemTrials_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/GolemTrials"
+    },
+    "/Lotus/Types/Items/Titles/GrineerNightmareTrialsTitle": {
+        "name": "/Lotus/Language/Titles/GrineerNightmareTrials_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/GrineerNightmareTrials"
+    },
+    "/Lotus/Types/Items/Titles/GrineerTrialsTitle": {
+        "name": "/Lotus/Language/Titles/GrineerTrials_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/GrineerTrials"
+    },
     "/Lotus/Types/Items/Titles/GuardianTitle": {
         "name": "/Lotus/Language/Titles/GuardianTitle_MarketTitle",
         "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
@@ -5008,6 +5116,17 @@
         "platinumCost": 0,
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/HunhullsKiller"
+    },
+    "/Lotus/Types/Items/Titles/IcebladeTitle": {
+        "name": "/Lotus/Language/Titles/IcebladeTitle_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/IcebladeTitle"
     },
     "/Lotus/Types/Items/Titles/IncarnonMasteryTitle": {
         "name": "/Lotus/Language/Titles/GenericTitle_MarketTitle",
@@ -5405,6 +5524,28 @@
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/Minesweeper"
     },
+    "/Lotus/Types/Items/Titles/MoonDevourerTitle": {
+        "name": "/Lotus/Language/Titles/MoonDevourerTitle_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/MoonDevourerTitle"
+    },
+    "/Lotus/Types/Items/Titles/MoonfleshTitle": {
+        "name": "/Lotus/Language/Titles/MoonfleshTitle_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/MoonfleshTitle"
+    },
     "/Lotus/Types/Items/Titles/NaramonBladeTitle": {
         "name": "/Lotus/Language/Titles/GenericTitle_MarketTitle",
         "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
@@ -5426,6 +5567,17 @@
         "platinumCost": 0,
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/NaramonBigSpender"
+    },
+    "/Lotus/Types/Items/Titles/NarinTitle": {
+        "name": "/Lotus/Language/Titles/NarinTitle_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/NarinTitle"
     },
     "/Lotus/Types/Items/Titles/NemesisOfErisTitle": {
         "name": "/Lotus/Language/Titles/TitleNemesisOfEris_Desc",
@@ -5570,6 +5722,17 @@
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/RailjackGarudaTitle"
     },
+    "/Lotus/Types/Items/Titles/RailmakerTitle": {
+        "name": "/Lotus/Language/Titles/RailmakerTitle_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/RailmakerTitle"
+    },
     "/Lotus/Types/Items/Titles/RedVeilTitle": {
         "name": "/Lotus/Language/Titles/TitleRedVeil_Desc",
         "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
@@ -5602,6 +5765,17 @@
         "platinumCost": 0,
         "excludeFromMarket": true,
         "titleTag": "/Lotus/Language/Titles/RememberTogether"
+    },
+    "/Lotus/Types/Items/Titles/RoadToTauTitle": {
+        "name": "/Lotus/Language/Titles/RoadToTau_MarketTitle",
+        "description": "/Lotus/Language/Titles/GenericTitle_MarketDescription",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/MiscItems/GenericHonoriaIcon.png",
+        "base": "/Lotus/Types/Items/TitleItem",
+        "codexSecret": false,
+        "excludeFromCodex": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true,
+        "titleTag": "/Lotus/Language/Titles/RoadToTau"
     },
     "/Lotus/Types/Items/Titles/SecondDreamTitle": {
         "name": "/Lotus/Language/Titles/GenericTitle_MarketTitle",
@@ -6565,10 +6739,28 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAztecross": {
+        "name": "/Lotus/Language/Glyphs/AztecrossName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/Aztecross.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBBSChainWarden": {
         "name": "/Lotus/Language/Glyphs/BBSChainWardenGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
         "icon": "/Lotus/Interface/Icons/Player/ContentCreators/BBSChainWarden.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBLUTE": {
+        "name": "/Lotus/Language/Glyphs/BLUTEName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/BLUTE.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20,
@@ -6752,6 +6944,15 @@
         "name": "/Lotus/Language/Glyphs/Buff00nGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
         "icon": "/Lotus/Interface/Icons/Player/ContentCreators/Buff00n.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBugbreach": {
+        "name": "/Lotus/Language/Glyphs/BugbreachName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/Bugbreach.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20,
@@ -7364,6 +7565,15 @@
         "name": "/Lotus/Language/Glyphs/DynoesName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
         "icon": "/Lotus/Interface/Icons/Player/ContentCreators/Dynoes.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEGirlTenno": {
+        "name": "/Lotus/Language/Glyphs/EGirlTennoName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/EGirlTenno.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20,
@@ -8007,6 +8217,15 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIronmouse": {
+        "name": "/Lotus/Language/Glyphs/IronmouseName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/Ironmouse.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIvorysMoon": {
         "name": "/Lotus/Language/Glyphs/IvorysMoonGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
@@ -8131,6 +8350,15 @@
         "name": "/Lotus/Language/Items/AvatarImageDefaultName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
         "icon": "/Lotus/Interface/Icons/Player/LotusSymbol.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKakitaros": {
+        "name": "/Lotus/Language/Glyphs/KakitarosName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/Kakitaros.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20,
@@ -8514,6 +8742,15 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLuckyGoblin": {
+        "name": "/Lotus/Language/Glyphs/LuckyGoblinName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/LuckyGoblin.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLynxaria": {
         "name": "/Lotus/Language/Glyphs/LynxariaGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
@@ -8573,6 +8810,15 @@
         "name": "/Lotus/Language/Glyphs/MK3GamingGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
         "icon": "/Lotus/Interface/Icons/Player/ContentCreators/MK3Gaming.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMactics": {
+        "name": "/Lotus/Language/Glyphs/MacticsName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/Mactics.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20,
@@ -8977,6 +9223,15 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePherpLancer": {
+        "name": "/Lotus/Language/Glyphs/PherpLancerName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/PherpLancer.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePhongFu": {
         "name": "/Lotus/Language/Glyphs/PhongFuGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
@@ -9366,6 +9621,15 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRoboMythos": {
+        "name": "/Lotus/Language/Glyphs/RoboMythosName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/RoboMythos.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRoyGaming": {
         "name": "/Lotus/Language/Glyphs/RoyGamingGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
@@ -9601,6 +9865,15 @@
         "name": "/Lotus/Language/Glyphs/ShinobiFufuGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
         "icon": "/Lotus/Interface/Icons/Player/ContentCreators/ShinobifufuGlyph.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShiroKosha": {
+        "name": "/Lotus/Language/Glyphs/ShiroKoshaName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/ShiroKosha.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20,
@@ -9950,6 +10223,15 @@
         "name": "/Lotus/Language/Glyphs/TeawrexGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
         "icon": "/Lotus/Interface/Icons/Player/ContentCreators/Teawrex.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTennoBen": {
+        "name": "/Lotus/Language/Glyphs/TennoBenName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/TennoBen.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20,
@@ -10315,6 +10597,15 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageViceroyCyndr": {
+        "name": "/Lotus/Language/Glyphs/ViceroyCyndrName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/Viceroycyndr.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVladislavaLynx": {
         "name": "/Lotus/Language/Glyphs/VladislavaLynxGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
@@ -10534,6 +10825,15 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageXiaoGuang": {
+        "name": "/Lotus/Language/Glyphs/XiaoGuangName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/XiaoGuang.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageXxVampixx": {
         "name": "/Lotus/Language/Glyphs/XxVampixxGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
@@ -10595,6 +10895,15 @@
         "name": "/Lotus/Language/Glyphs/ZexiontatGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
         "icon": "/Lotus/Interface/Icons/Player/ContentCreators/Zexiontat.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZliDe": {
+        "name": "/Lotus/Language/Glyphs/ZliDeName",
+        "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/ContentCreators/ZliDe.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20,
@@ -10804,6 +11113,24 @@
         "name": "/Lotus/Language/Primes/AvatarCalibanPrimeDarkName",
         "description": "/Lotus/Language/Primes/AvatarCalibanPrimeDarkDesc",
         "icon": "/Lotus/Interface/Icons/Player/CalibanPrimeAvatarDark.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 10,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/Primes/ImageCitrinePrimeBright": {
+        "name": "/Lotus/Language/Primes/AvatarCitrinePrimeBrightName",
+        "description": "/Lotus/Language/Primes/AvatarCitrinePrimeBrightDesc",
+        "icon": "/Lotus/Interface/Icons/Player/CitrinePrimeAvatarBright.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 10,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/Primes/ImageCitrinePrimeDark": {
+        "name": "/Lotus/Language/Primes/AvatarCitrinePrimeDarkName",
+        "description": "/Lotus/Language/Primes/AvatarCitrinePrimeDarkDesc",
+        "icon": "/Lotus/Interface/Icons/Player/CitrinePrimeAvatarDark.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 10,
@@ -11500,6 +11827,24 @@
         "platinumCost": 0,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/Seasonal/AvatarImageHalloween2026FollieGlyph": {
+        "name": "/Lotus/Language/Seasonal/Halloween2026FollieGlyphName",
+        "description": "/Lotus/Language/Seasonal/Halloween2026FollieGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/FollieHalloween.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/Seasonal/AvatarImageHalloween2026VorunaGlyph": {
+        "name": "/Lotus/Language/Seasonal/Halloween2026VorunaGlyphName",
+        "description": "/Lotus/Language/Seasonal/Halloween2026VorunaGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/VorunaHalloween.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/AvatarImages/Seasonal/AvatarImageYearOfTheDragonGlyph": {
         "name": "/Lotus/Language/Glyphs/YearOfTheDragonGlyphName",
         "description": "/Lotus/Language/Glyphs/YearOfTheDragonGlyphDesc",
@@ -11995,6 +12340,38 @@
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 15
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageNarinAltBright": {
+        "name": "/Lotus/Language/Glyphs/AvatarNarinAltBrightName",
+        "description": "/Lotus/Language/Glyphs/AvatarNarinAltBrightDesc",
+        "icon": "/Lotus/Interface/Icons/Player/NarinAvatarAltBright.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 10
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageNarinAltDark": {
+        "name": "/Lotus/Language/Glyphs/AvatarNarinAltDarkName",
+        "description": "/Lotus/Language/Glyphs/AvatarNarinAltDarkDesc",
+        "icon": "/Lotus/Interface/Icons/Player/NarinAvatarAltDark.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 10
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageNarinBright": {
+        "name": "/Lotus/Language/Glyphs/AvatarNarinBrightName",
+        "description": "/Lotus/Language/Glyphs/AvatarNarinBrightDesc",
+        "icon": "/Lotus/Interface/Icons/Player/NarinAvatarBright.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 10
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageNarinDark": {
+        "name": "/Lotus/Language/Glyphs/AvatarNarinDarkName",
+        "description": "/Lotus/Language/Glyphs/AvatarNarinDarkDesc",
+        "icon": "/Lotus/Interface/Icons/Player/NarinAvatarDark.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 10
     },
     "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageNokkoAltBright": {
         "name": "/Lotus/Language/Glyphs/AvatarNokkoAltBrightName",
@@ -12797,6 +13174,15 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCarryTheFire": {
+        "name": "/Lotus/Language/Glyphs/CarryTheFireName",
+        "description": "/Lotus/Language/Glyphs/CarryTheFireDesc",
+        "icon": "/Lotus/Interface/Icons/Player/CarryTheFire.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/AvatarImages/AvatarImageChassisGlyph": {
         "name": "/Lotus/Language/Glyphs/ChassisGlyphName",
         "description": "/Lotus/Language/Glyphs/ChassisGlyphDesc",
@@ -12854,6 +13240,14 @@
         "codexSecret": true,
         "platinumCost": 20
     },
+    "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCommunityCitrine": {
+        "name": "/Lotus/Language/Glyphs/CommunityCitrineName",
+        "description": "/Lotus/Language/Glyphs/CommunityCitrineDesc",
+        "icon": "/Lotus/Interface/Icons/Player/CommunityCitrine.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20
+    },
     "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCommunityClemComic": {
         "name": "/Lotus/Language/Glyphs/CommunityClemComicGlyphName",
         "description": "/Lotus/Language/Glyphs/CommunityClemComicGlyphDesc",
@@ -12891,6 +13285,14 @@
         "name": "/Lotus/Language/Glyphs/CommunityFollieName",
         "description": "/Lotus/Language/Glyphs/CommunityFollieDesc",
         "icon": "/Lotus/Interface/Icons/Player/CommunityFollieGlyph.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCommunityFrost": {
+        "name": "/Lotus/Language/Glyphs/CommunityFrostName",
+        "description": "/Lotus/Language/Glyphs/CommunityFrostDesc",
+        "icon": "/Lotus/Interface/Icons/Player/CommunityFrost.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20
@@ -12986,6 +13388,14 @@
         "codexSecret": true,
         "platinumCost": 20
     },
+    "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCommunityNarin": {
+        "name": "/Lotus/Language/Glyphs/CommunityNarinName",
+        "description": "/Lotus/Language/Glyphs/CommunityNarinDesc",
+        "icon": "/Lotus/Interface/Icons/Player/CommunityNarin.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20
+    },
     "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCommunityNokkoGlyph": {
         "name": "/Lotus/Language/Glyphs/CommunityNokkoGlyphName",
         "description": "/Lotus/Language/Glyphs/CommunityNokkoGlyphDesc",
@@ -12994,6 +13404,14 @@
         "codexSecret": true,
         "platinumCost": 20,
         "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCommunityOctavia": {
+        "name": "/Lotus/Language/Glyphs/CommunityOctaviaName",
+        "description": "/Lotus/Language/Glyphs/CommunityOctaviaDesc",
+        "icon": "/Lotus/Interface/Icons/Player/CommunityOctavia.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20
     },
     "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCommunityQorvex": {
         "name": "/Lotus/Language/Glyphs/CommunityQorvexGlyphName",
@@ -13015,6 +13433,14 @@
         "name": "/Lotus/Language/Glyphs/CommunitySarynGlyphName",
         "description": "/Lotus/Language/Glyphs/CommunitySarynGlyphDesc",
         "icon": "/Lotus/Interface/Icons/Player/CommunitySarynGlyph.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCommunitySevagoth": {
+        "name": "/Lotus/Language/Glyphs/CommunitySevagothName",
+        "description": "/Lotus/Language/Glyphs/CommunitySevagothDesc",
+        "icon": "/Lotus/Interface/Icons/Player/CommunitySevagoth.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20
@@ -13509,6 +13935,15 @@
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 20
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/AvatarImageEvilBaroIcon": {
+        "name": "/Lotus/Language/Glyphs/EvilBaroIconGlyphName",
+        "description": "/Lotus/Language/Glyphs/EvilBaroIconGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/Halloween26EvilBaro.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": false,
+        "platinumCost": 20,
+        "excludeFromMarket": true
     },
     "/Lotus/Types/StoreItems/AvatarImages/AvatarImageExcaliburAction": {
         "name": "/Lotus/Language/Items/ExcaliburActionGlyphName",
@@ -15323,6 +15758,15 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/AvatarImageQTCC2026ValkyrVoruna": {
+        "name": "/Lotus/Language/Glyphs/QTCC2026ValkyrVorunaName",
+        "description": "/Lotus/Language/Glyphs/QTCC2026ValkyrVorunaDesc",
+        "icon": "/Lotus/Interface/Icons/Player/QTCC2026ValkyrVoruna.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20,
+        "excludeFromMarket": true
+    },
     "/Lotus/Types/StoreItems/AvatarImages/AvatarImageQuincyAccoladeGlyph": {
         "name": "/Lotus/Language/Glyphs/QuincyAccoladeGlyphName",
         "description": "/Lotus/Language/Glyphs/1999BossFightGlyphsDesc",
@@ -16254,6 +16698,23 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/BabyNatahGlyph": {
+        "name": "/Lotus/Language/Glyphs/BabyNatahGlyphName",
+        "description": "/Lotus/Language/Glyphs/BabyNatahGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/BabyNatahGlyph.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 10,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/BansheeDeluxeGlyph": {
+        "name": "/Lotus/Language/Deluxe/BansheeDeluxeGlyphName",
+        "description": "/Lotus/Language/Deluxe/BansheeDeluxeGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/CommunityBansheeDeluxe2Glyph.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 20
+    },
     "/Lotus/Types/StoreItems/AvatarImages/CNY2023RabbitGlyph": {
         "name": "/Lotus/Language/Glyphs/CNY2023RabbitGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
@@ -16580,6 +17041,14 @@
         "name": "/Lotus/Language/Items/AvatarBansheeDeluxeName",
         "description": "/Lotus/Language/Items/AvatarBansheeDeluxeDesc",
         "icon": "/Lotus/Interface/Icons/Player/BansheeDeluxeAvatar.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 15
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/ImageBansheeDeluxeTwo": {
+        "name": "/Lotus/Language/Glyphs/AvatarBansheeDeluxe2Name",
+        "description": "/Lotus/Language/Glyphs/AvatarBansheeDeluxe2Desc",
+        "icon": "/Lotus/Interface/Icons/Player/BansheeDeluxe2Avatar.png",
         "base": "/Lotus/Types/Items/AvatarImageItem",
         "codexSecret": true,
         "platinumCost": 15
@@ -19083,6 +19552,14 @@
         "platinumCost": 20,
         "excludeFromMarket": true
     },
+    "/Lotus/Types/StoreItems/AvatarImages/ImageQorvexDeluxe": {
+        "name": "/Lotus/Language/Glyphs/AvatarQorvexDeluxeName",
+        "description": "/Lotus/Language/Glyphs/AvatarQorvexDeluxeDesc",
+        "icon": "/Lotus/Interface/Icons/Player/QorvexDeluxeAvatar.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 15
+    },
     "/Lotus/Types/StoreItems/AvatarImages/ImageRailjackInAction": {
         "name": "/Lotus/Language/Glyphs/RailjackInActionGlyphName",
         "description": "/Lotus/Language/Glyphs/GenericGlyphDesc",
@@ -20781,6 +21258,24 @@
         "codexSecret": true,
         "excludeFromCodex": true,
         "platinumCost": 20,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/VesselFemaleGlyph": {
+        "name": "/Lotus/Language/Glyphs/VesselFemaleGlyphName",
+        "description": "/Lotus/Language/Glyphs/VesselFemaleGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/VesselFemaleGlyph.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 10,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Types/StoreItems/AvatarImages/VesselMaleGlyph": {
+        "name": "/Lotus/Language/Glyphs/VesselMaleGlyphName",
+        "description": "/Lotus/Language/Glyphs/VesselMaleGlyphDesc",
+        "icon": "/Lotus/Interface/Icons/Player/VesselMaleGlyph.png",
+        "base": "/Lotus/Types/Items/AvatarImageItem",
+        "codexSecret": true,
+        "platinumCost": 10,
         "excludeFromMarket": true
     },
     "/Lotus/Types/StoreItems/AvatarImages/XMas20DaughterGlyph": {
@@ -34696,7 +35191,279 @@
             }
         ],
         "platinumCost": 75,
-        "excludeFromMarket": true
+        "excludeFromMarket": true,
+        "legacyColours": [
+            {
+                "value": "0x00F08859"
+            },
+            {
+                "value": "0x00F2A081"
+            },
+            {
+                "value": "0x00F3A88F"
+            },
+            {
+                "value": "0x00FCAF94"
+            },
+            {
+                "value": "0x00FFC0AB"
+            },
+            {
+                "value": "0x00F3A67A"
+            },
+            {
+                "value": "0x00F5B595"
+            },
+            {
+                "value": "0x00F6BC9F"
+            },
+            {
+                "value": "0x00FFC3A4"
+            },
+            {
+                "value": "0x00FFD4BE"
+            },
+            {
+                "value": "0x00F8D1A2"
+            },
+            {
+                "value": "0x00F9D8B2"
+            },
+            {
+                "value": "0x00F9DBB8"
+            },
+            {
+                "value": "0x00FFE3C4"
+            },
+            {
+                "value": "0x00FFEDD9"
+            },
+            {
+                "value": "0x00FAE4B2"
+            },
+            {
+                "value": "0x00FBE8BF"
+            },
+            {
+                "value": "0x00FBEAC5"
+            },
+            {
+                "value": "0x00FFF1D2"
+            },
+            {
+                "value": "0x00FFF9E2"
+            },
+            {
+                "value": "0x00EFDBAF"
+            },
+            {
+                "value": "0x00F1E1BC"
+            },
+            {
+                "value": "0x00F2E3C2"
+            },
+            {
+                "value": "0x00FBEBC9"
+            },
+            {
+                "value": "0x00FFF4DA"
+            },
+            {
+                "value": "0x00C9C2A6"
+            },
+            {
+                "value": "0x00D2CCB5"
+            },
+            {
+                "value": "0x00D5CFBC"
+            },
+            {
+                "value": "0x00DDD7C2"
+            },
+            {
+                "value": "0x00E7E3CE"
+            },
+            {
+                "value": "0x00A1A99B"
+            },
+            {
+                "value": "0x00B2B8AD"
+            },
+            {
+                "value": "0x00B8BDB4"
+            },
+            {
+                "value": "0x00BFC3BB"
+            },
+            {
+                "value": "0x00CBD0C7"
+            },
+            {
+                "value": "0x008A918D"
+            },
+            {
+                "value": "0x00A0A6A2"
+            },
+            {
+                "value": "0x00A9AEAA"
+            },
+            {
+                "value": "0x00AFB4B1"
+            },
+            {
+                "value": "0x00BCC1BE"
+            },
+            {
+                "value": "0x004C5D65"
+            },
+            {
+                "value": "0x007A8287"
+            },
+            {
+                "value": "0x00889094"
+            },
+            {
+                "value": "0x008D969A"
+            },
+            {
+                "value": "0x009BA4A7"
+            },
+            {
+                "value": "0x00001C3B"
+            },
+            {
+                "value": "0x005C6A77"
+            },
+            {
+                "value": "0x00727B87"
+            },
+            {
+                "value": "0x00767F8C"
+            },
+            {
+                "value": "0x00848C99"
+            },
+            {
+                "value": "0x00480032"
+            },
+            {
+                "value": "0x007D5F6E"
+            },
+            {
+                "value": "0x008C747F"
+            },
+            {
+                "value": "0x00907884"
+            },
+            {
+                "value": "0x009E8793"
+            },
+            {
+                "value": "0x00800015"
+            },
+            {
+                "value": "0x00996569"
+            },
+            {
+                "value": "0x00A3787B"
+            },
+            {
+                "value": "0x00A97D7F"
+            },
+            {
+                "value": "0x00B68B8D"
+            },
+            {
+                "value": "0x00940000"
+            },
+            {
+                "value": "0x00A76363"
+            },
+            {
+                "value": "0x00AF7777"
+            },
+            {
+                "value": "0x00B67C7C"
+            },
+            {
+                "value": "0x00C28A8A"
+            },
+            {
+                "value": "0x00963B15"
+            },
+            {
+                "value": "0x00A97369"
+            },
+            {
+                "value": "0x00B1837B"
+            },
+            {
+                "value": "0x00B7887F"
+            },
+            {
+                "value": "0x00C3968D"
+            },
+            {
+                "value": "0x00A99000"
+            },
+            {
+                "value": "0x00BDA75A"
+            },
+            {
+                "value": "0x00C3AF72"
+            },
+            {
+                "value": "0x00CAB475"
+            },
+            {
+                "value": "0x00D6C284"
+            },
+            {
+                "value": "0x00A1A050"
+            },
+            {
+                "value": "0x00B2B17C"
+            },
+            {
+                "value": "0x00B8B88A"
+            },
+            {
+                "value": "0x00BFBE8F"
+            },
+            {
+                "value": "0x00CBCA9C"
+            },
+            {
+                "value": "0x00D6C200"
+            },
+            {
+                "value": "0x00DCCB55"
+            },
+            {
+                "value": "0x00DFCF6D"
+            },
+            {
+                "value": "0x00E7D770"
+            },
+            {
+                "value": "0x00F0E17E"
+            },
+            {
+                "value": "0x00FFD400"
+            },
+            {
+                "value": "0x00FFDB00"
+            },
+            {
+                "value": "0x00FFE540"
+            },
+            {
+                "value": "0x00FFED42"
+            },
+            {
+                "value": "0x00FFF64E"
+            }
+        ]
     },
     "/Lotus/Types/StoreItems/SuitCustomizations/ColourPickerJadeItem": {
         "name": "/Lotus/Language/Items/JadeColorPickerName",
@@ -40305,7 +41072,279 @@
             }
         ],
         "platinumCost": 75,
-        "excludeFromMarket": true
+        "excludeFromMarket": true,
+        "legacyColours": [
+            {
+                "value": "0x00F14A52"
+            },
+            {
+                "value": "0x00FFFFFF"
+            },
+            {
+                "value": "0x00F14A52"
+            },
+            {
+                "value": "0x00FFFFFF"
+            },
+            {
+                "value": "0x00F14A52"
+            },
+            {
+                "value": "0x00F04C55"
+            },
+            {
+                "value": "0x00FEFEFF"
+            },
+            {
+                "value": "0x00F04A54"
+            },
+            {
+                "value": "0x00FFFFFF"
+            },
+            {
+                "value": "0x00F14A52"
+            },
+            {
+                "value": "0x00EE4E57"
+            },
+            {
+                "value": "0x00FDFEFF"
+            },
+            {
+                "value": "0x00EF4C55"
+            },
+            {
+                "value": "0x00FEFEFF"
+            },
+            {
+                "value": "0x00F04A55"
+            },
+            {
+                "value": "0x00EC505C"
+            },
+            {
+                "value": "0x00FCFDFF"
+            },
+            {
+                "value": "0x00ED5059"
+            },
+            {
+                "value": "0x00FCFDFF"
+            },
+            {
+                "value": "0x00EE4E59"
+            },
+            {
+                "value": "0x00EA545F"
+            },
+            {
+                "value": "0x00FAFCFF"
+            },
+            {
+                "value": "0x00EB525D"
+            },
+            {
+                "value": "0x00FBFCFF"
+            },
+            {
+                "value": "0x00ED505C"
+            },
+            {
+                "value": "0x00E85565"
+            },
+            {
+                "value": "0x00F9FBFE"
+            },
+            {
+                "value": "0x00E95462"
+            },
+            {
+                "value": "0x00FAFCFE"
+            },
+            {
+                "value": "0x00EB545F"
+            },
+            {
+                "value": "0x00E65969"
+            },
+            {
+                "value": "0x00F8FAFE"
+            },
+            {
+                "value": "0x00E75766"
+            },
+            {
+                "value": "0x00F9FBFE"
+            },
+            {
+                "value": "0x00E85565"
+            },
+            {
+                "value": "0x00E45C6B"
+            },
+            {
+                "value": "0x00F6F9FE"
+            },
+            {
+                "value": "0x00E55969"
+            },
+            {
+                "value": "0x00F8FAFE"
+            },
+            {
+                "value": "0x00E65967"
+            },
+            {
+                "value": "0x00E15D70"
+            },
+            {
+                "value": "0x00F5F9FE"
+            },
+            {
+                "value": "0x00E35D6E"
+            },
+            {
+                "value": "0x00F6F9FE"
+            },
+            {
+                "value": "0x00E45C6B"
+            },
+            {
+                "value": "0x00DF6073"
+            },
+            {
+                "value": "0x00F3F7FE"
+            },
+            {
+                "value": "0x00E05F72"
+            },
+            {
+                "value": "0x00F5F8FE"
+            },
+            {
+                "value": "0x00E15D6F"
+            },
+            {
+                "value": "0x00DD6376"
+            },
+            {
+                "value": "0x00F2F6FD"
+            },
+            {
+                "value": "0x00DE6074"
+            },
+            {
+                "value": "0x00F3F7FD"
+            },
+            {
+                "value": "0x00DF6074"
+            },
+            {
+                "value": "0x00DB6378"
+            },
+            {
+                "value": "0x00F0F6FD"
+            },
+            {
+                "value": "0x00DC6377"
+            },
+            {
+                "value": "0x00F2F6FD"
+            },
+            {
+                "value": "0x00DD6276"
+            },
+            {
+                "value": "0x00DA657B"
+            },
+            {
+                "value": "0x00F0F5FD"
+            },
+            {
+                "value": "0x00DA657A"
+            },
+            {
+                "value": "0x00F0F6FD"
+            },
+            {
+                "value": "0x00DB637A"
+            },
+            {
+                "value": "0x007E8AC3"
+            },
+            {
+                "value": "0x007F88BC"
+            },
+            {
+                "value": "0x008186B7"
+            },
+            {
+                "value": "0x008384B3"
+            },
+            {
+                "value": "0x008483AF"
+            },
+            {
+                "value": "0x007C8BC7"
+            },
+            {
+                "value": "0x007E89C2"
+            },
+            {
+                "value": "0x008087BC"
+            },
+            {
+                "value": "0x008186B6"
+            },
+            {
+                "value": "0x008384B2"
+            },
+            {
+                "value": "0x007A8CCB"
+            },
+            {
+                "value": "0x007C8BC6"
+            },
+            {
+                "value": "0x007E89C1"
+            },
+            {
+                "value": "0x008087BB"
+            },
+            {
+                "value": "0x008285B5"
+            },
+            {
+                "value": "0x00788DCF"
+            },
+            {
+                "value": "0x007A8BCA"
+            },
+            {
+                "value": "0x007D8AC5"
+            },
+            {
+                "value": "0x007E88BF"
+            },
+            {
+                "value": "0x008086BA"
+            },
+            {
+                "value": "0x00778ED2"
+            },
+            {
+                "value": "0x007A8DCE"
+            },
+            {
+                "value": "0x007B8BC9"
+            },
+            {
+                "value": "0x007D89C4"
+            },
+            {
+                "value": "0x007F88BE"
+            }
+        ]
     },
     "/Lotus/Types/StoreItems/SuitCustomizations/ColourPickerRhinoHeirloom": {
         "name": "/Lotus/Language/Heirloom/ColourPickerRhinoHeirloomName",
@@ -40867,6 +41906,287 @@
             }
         ],
         "platinumCost": 75
+    },
+    "/Lotus/Types/StoreItems/SuitCustomizations/ColourPickerSentientWomb": {
+        "name": "/Lotus/Language/Cosmetics/ColourPickerSentientWombName",
+        "description": "/Lotus/Language/Cosmetics/ColourPickerSentientWombDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/Palettes/ColorPickerSentientWomb.png",
+        "base": "/Lotus/Types/Items/ColorPickerItem",
+        "codexSecret": true,
+        "hexColours": [
+            {
+                "value": "0x00305D72"
+            },
+            {
+                "value": "0x0033647A"
+            },
+            {
+                "value": "0x00376A82"
+            },
+            {
+                "value": "0x003A708A"
+            },
+            {
+                "value": "0x003D7791"
+            },
+            {
+                "value": "0x00407D99"
+            },
+            {
+                "value": "0x004383A1"
+            },
+            {
+                "value": "0x004789A8"
+            },
+            {
+                "value": "0x004A90B0"
+            },
+            {
+                "value": "0x004D96B8"
+            },
+            {
+                "value": "0x00509CBF"
+            },
+            {
+                "value": "0x0054A2C7"
+            },
+            {
+                "value": "0x0057A9CF"
+            },
+            {
+                "value": "0x005AAFD6"
+            },
+            {
+                "value": "0x005DB5DE"
+            },
+            {
+                "value": "0x0060BBE6"
+            },
+            {
+                "value": "0x0064C2ED"
+            },
+            {
+                "value": "0x0067C8F5"
+            },
+            {
+                "value": "0x006ACEFC"
+            },
+            {
+                "value": "0x0072D0FC"
+            },
+            {
+                "value": "0x002F6872"
+            },
+            {
+                "value": "0x0032707A"
+            },
+            {
+                "value": "0x00357782"
+            },
+            {
+                "value": "0x00387E8A"
+            },
+            {
+                "value": "0x003C8491"
+            },
+            {
+                "value": "0x003F8B99"
+            },
+            {
+                "value": "0x004292A1"
+            },
+            {
+                "value": "0x004599A8"
+            },
+            {
+                "value": "0x0048A0B0"
+            },
+            {
+                "value": "0x004BA7B8"
+            },
+            {
+                "value": "0x004EAEBF"
+            },
+            {
+                "value": "0x0052B5C7"
+            },
+            {
+                "value": "0x0055BCCF"
+            },
+            {
+                "value": "0x0058C3D6"
+            },
+            {
+                "value": "0x005BCADE"
+            },
+            {
+                "value": "0x005ED1E6"
+            },
+            {
+                "value": "0x0061D8ED"
+            },
+            {
+                "value": "0x0064DFF5"
+            },
+            {
+                "value": "0x0068E6FC"
+            },
+            {
+                "value": "0x006FE7FC"
+            },
+            {
+                "value": "0x007898AE"
+            },
+            {
+                "value": "0x007296AD"
+            },
+            {
+                "value": "0x006D94AD"
+            },
+            {
+                "value": "0x006892AD"
+            },
+            {
+                "value": "0x006390AD"
+            },
+            {
+                "value": "0x005E8DAD"
+            },
+            {
+                "value": "0x00588BAD"
+            },
+            {
+                "value": "0x005389AD"
+            },
+            {
+                "value": "0x004E87AD"
+            },
+            {
+                "value": "0x004985AD"
+            },
+            {
+                "value": "0x004483AD"
+            },
+            {
+                "value": "0x003E81AD"
+            },
+            {
+                "value": "0x00397FAD"
+            },
+            {
+                "value": "0x00347DAD"
+            },
+            {
+                "value": "0x002F7BAD"
+            },
+            {
+                "value": "0x002A79AD"
+            },
+            {
+                "value": "0x002477AD"
+            },
+            {
+                "value": "0x001F75AD"
+            },
+            {
+                "value": "0x001A72AD"
+            },
+            {
+                "value": "0x001570AD"
+            },
+            {
+                "value": "0x00A29E98"
+            },
+            {
+                "value": "0x00A39D95"
+            },
+            {
+                "value": "0x00A39B90"
+            },
+            {
+                "value": "0x00A3998B"
+            },
+            {
+                "value": "0x00A39786"
+            },
+            {
+                "value": "0x00A39581"
+            },
+            {
+                "value": "0x00A3947C"
+            },
+            {
+                "value": "0x00A39277"
+            },
+            {
+                "value": "0x00A39072"
+            },
+            {
+                "value": "0x00A38E6D"
+            },
+            {
+                "value": "0x00A38C68"
+            },
+            {
+                "value": "0x00A38A64"
+            },
+            {
+                "value": "0x00A3885F"
+            },
+            {
+                "value": "0x00A3865A"
+            },
+            {
+                "value": "0x00A38455"
+            },
+            {
+                "value": "0x00A38250"
+            },
+            {
+                "value": "0x00A3804B"
+            },
+            {
+                "value": "0x00A37E46"
+            },
+            {
+                "value": "0x00A37C41"
+            },
+            {
+                "value": "0x00A37A3C"
+            },
+            {
+                "value": "0x00EDEDED"
+            },
+            {
+                "value": "0x00E6E6E6"
+            },
+            {
+                "value": "0x00DEDEDE"
+            },
+            {
+                "value": "0x00D6D6D6"
+            },
+            {
+                "value": "0x00CFCFCF"
+            },
+            {
+                "value": "0x00C7C7C7"
+            },
+            {
+                "value": "0x00BFBFBF"
+            },
+            {
+                "value": "0x00B8B8B8"
+            },
+            {
+                "value": "0x00B0B0B0"
+            },
+            {
+                "value": "0x00A8A8A8"
+            }
+        ],
+        "platinumCost": 75,
+        "excludeFromMarket": true
     },
     "/Lotus/Types/StoreItems/SuitCustomizations/ColourPickerShamrockItem": {
         "name": "/Lotus/Language/Items/ShamrockColourPickerName",
@@ -45628,7 +46948,279 @@
                 "value": "0x00121414"
             }
         ],
-        "platinumCost": 75
+        "platinumCost": 75,
+        "legacyColours": [
+            {
+                "value": "0x00EFEFEF"
+            },
+            {
+                "value": "0x00F0F1F1"
+            },
+            {
+                "value": "0x00F2F3F3"
+            },
+            {
+                "value": "0x00F8F8F8"
+            },
+            {
+                "value": "0x00FCFCFC"
+            },
+            {
+                "value": "0x00E6E7E7"
+            },
+            {
+                "value": "0x00E9EAEA"
+            },
+            {
+                "value": "0x00ECEDED"
+            },
+            {
+                "value": "0x00F2F3F3"
+            },
+            {
+                "value": "0x00F8F8F8"
+            },
+            {
+                "value": "0x00DFE0E0"
+            },
+            {
+                "value": "0x00E2E4E4"
+            },
+            {
+                "value": "0x00E6E7E7"
+            },
+            {
+                "value": "0x00ECECEC"
+            },
+            {
+                "value": "0x00F0F1F1"
+            },
+            {
+                "value": "0x00D6D8D9"
+            },
+            {
+                "value": "0x00DBDCDC"
+            },
+            {
+                "value": "0x00DFE1E1"
+            },
+            {
+                "value": "0x00E5E6E6"
+            },
+            {
+                "value": "0x00EAEAEA"
+            },
+            {
+                "value": "0x00D0D2D2"
+            },
+            {
+                "value": "0x00D2D4D5"
+            },
+            {
+                "value": "0x00D8D9D9"
+            },
+            {
+                "value": "0x00DEDFDF"
+            },
+            {
+                "value": "0x00E2E3E3"
+            },
+            {
+                "value": "0x00CBCDCE"
+            },
+            {
+                "value": "0x00CECFD0"
+            },
+            {
+                "value": "0x00D0D2D2"
+            },
+            {
+                "value": "0x00D6D7D8"
+            },
+            {
+                "value": "0x00DADBDB"
+            },
+            {
+                "value": "0x00C2C5C5"
+            },
+            {
+                "value": "0x00C6C8C8"
+            },
+            {
+                "value": "0x00C8CACB"
+            },
+            {
+                "value": "0x00CECFCF"
+            },
+            {
+                "value": "0x00D2D3D4"
+            },
+            {
+                "value": "0x00B4B6B7"
+            },
+            {
+                "value": "0x00B8BABB"
+            },
+            {
+                "value": "0x00BABDBE"
+            },
+            {
+                "value": "0x00C0C3C4"
+            },
+            {
+                "value": "0x00C6C8C8"
+            },
+            {
+                "value": "0x00A7AAAA"
+            },
+            {
+                "value": "0x00ACAEAF"
+            },
+            {
+                "value": "0x00AFB2B3"
+            },
+            {
+                "value": "0x00B5B8B9"
+            },
+            {
+                "value": "0x00BABDBE"
+            },
+            {
+                "value": "0x0094979A"
+            },
+            {
+                "value": "0x009C9FA0"
+            },
+            {
+                "value": "0x00A0A3A4"
+            },
+            {
+                "value": "0x00A5AAAA"
+            },
+            {
+                "value": "0x00AAADAF"
+            },
+            {
+                "value": "0x00888A8B"
+            },
+            {
+                "value": "0x008E9193"
+            },
+            {
+                "value": "0x00939697"
+            },
+            {
+                "value": "0x009A9C9D"
+            },
+            {
+                "value": "0x009CA0A0"
+            },
+            {
+                "value": "0x0076787A"
+            },
+            {
+                "value": "0x007F8384"
+            },
+            {
+                "value": "0x00858889"
+            },
+            {
+                "value": "0x00898C8E"
+            },
+            {
+                "value": "0x00909394"
+            },
+            {
+                "value": "0x00626666"
+            },
+            {
+                "value": "0x006E7273"
+            },
+            {
+                "value": "0x00757778"
+            },
+            {
+                "value": "0x007B7D7E"
+            },
+            {
+                "value": "0x007E8283"
+            },
+            {
+                "value": "0x00464A4A"
+            },
+            {
+                "value": "0x00555A5A"
+            },
+            {
+                "value": "0x005D6262"
+            },
+            {
+                "value": "0x00656769"
+            },
+            {
+                "value": "0x00696D6F"
+            },
+            {
+                "value": "0x00323D3D"
+            },
+            {
+                "value": "0x004E5252"
+            },
+            {
+                "value": "0x00575A5A"
+            },
+            {
+                "value": "0x005C6060"
+            },
+            {
+                "value": "0x00606363"
+            },
+            {
+                "value": "0x002E3232"
+            },
+            {
+                "value": "0x00464A4A"
+            },
+            {
+                "value": "0x004C5252"
+            },
+            {
+                "value": "0x00545757"
+            },
+            {
+                "value": "0x00575C5C"
+            },
+            {
+                "value": "0x00222727"
+            },
+            {
+                "value": "0x003D4040"
+            },
+            {
+                "value": "0x00484A4A"
+            },
+            {
+                "value": "0x00505252"
+            },
+            {
+                "value": "0x00525454"
+            },
+            {
+                "value": "0x00000000"
+            },
+            {
+                "value": "0x003B3D3D"
+            },
+            {
+                "value": "0x00424646"
+            },
+            {
+                "value": "0x004A4C4C"
+            },
+            {
+                "value": "0x004C5050"
+            }
+        ]
     },
     "/Lotus/Upgrades/Skins/Alchemist/UnlockAlchemistAgile": {
         "name": "/Lotus/Language/Cosmetics/AlchemistAgileAnims",
@@ -45939,6 +47531,24 @@
         "icon": "/Lotus/Interface/Icons/StoreIcons/AnimationSets/ChromaNoble.png",
         "base": "/EE/Types/Engine/UIFlavourItem",
         "codexSecret": true,
+        "platinumCost": 50
+    },
+    "/Lotus/Upgrades/Skins/Duelist/UnlockDuelistAgile": {
+        "name": "/Lotus/Language/Cosmetics/DuelistAgileAnims",
+        "description": "/Lotus/Language/Cosmetics/UnlockDuelistAgileAnimsDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/AnimationSets/NarinAgile.png",
+        "base": "/EE/Types/Engine/UIFlavourItem",
+        "codexSecret": true,
+        "excludeFromCodex": true,
+        "platinumCost": 50
+    },
+    "/Lotus/Upgrades/Skins/Duelist/UnlockDuelistNoble": {
+        "name": "/Lotus/Language/Cosmetics/DuelistNobleAnims",
+        "description": "/Lotus/Language/Cosmetics/UnlockDuelistNobleAnimsDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/AnimationSets/NarinNoble.png",
+        "base": "/EE/Types/Engine/UIFlavourItem",
+        "codexSecret": true,
+        "excludeFromCodex": true,
         "platinumCost": 50
     },
     "/Lotus/Upgrades/Skins/Ember/UnlockEmberAgile": {
@@ -46470,6 +48080,15 @@
         "platinumCost": 0,
         "excludeFromMarket": true
     },
+    "/Lotus/Upgrades/Skins/Liset/CryobellHoodOrnament": {
+        "name": "/Lotus/Language/ShipDecorations/CryobellHoodOrnamentName",
+        "description": "/Lotus/Language/ShipDecorations/CryobellHoodOrnamentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Railjack/HoodOrnament/CryobellHoodOrnament.png",
+        "base": "/Lotus/Types/Items/ShipAttachmentItem",
+        "codexSecret": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true
+    },
     "/Lotus/Upgrades/Skins/Liset/DexLisetSkin": {
         "name": "/Lotus/Language/Skins/DexLisetSkinName",
         "description": "/Lotus/Language/Skins/DexLisetSkinDesc",
@@ -46477,6 +48096,15 @@
         "base": "/Lotus/Types/Items/ShipExteriorSkinItem",
         "codexSecret": false,
         "platinumCost": 90,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Liset/DuelistHoodOrnament": {
+        "name": "/Lotus/Language/Skins/DuelistHoodOrnamentName",
+        "description": "/Lotus/Language/Skins/DuelistHoodOrnamentDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Railjack/HoodOrnament/DuelistHoodOrnament.png",
+        "base": "/Lotus/Types/Items/ShipAttachmentItem",
+        "codexSecret": false,
+        "platinumCost": 0,
         "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Liset/InarosLisetSkin": {
@@ -46573,6 +48201,24 @@
         "base": "/Lotus/Types/Items/ShipExteriorSkinItem",
         "codexSecret": false,
         "platinumCost": 50,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Liset/LisetDOTDSkin": {
+        "name": "/Lotus/Language/Seasonal/DOTD2026LisetSkinName",
+        "description": "/Lotus/Language/Seasonal/DOTD2026LisetSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Skins/LisetDOTDSkin.png",
+        "base": "/Lotus/Types/Items/ShipExteriorSkinItem",
+        "codexSecret": false,
+        "platinumCost": 90,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Liset/LisetDuelistSkin": {
+        "name": "/Lotus/Language/Skins/LisetDuelistSkinName",
+        "description": "/Lotus/Language/Skins/LisetDuelistSkinDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Skins/LisetDuelistSkin.png",
+        "base": "/Lotus/Types/Items/ShipExteriorSkinItem",
+        "codexSecret": false,
+        "platinumCost": 90,
         "excludeFromMarket": true
     },
     "/Lotus/Upgrades/Skins/Liset/LisetInsectSkinCamo": {
@@ -46892,6 +48538,15 @@
         "icon": "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Railjack/HoodOrnament/PeritaHoodOrnament.png",
         "base": "/Lotus/Types/Items/ShipAttachmentItem",
         "codexSecret": true,
+        "platinumCost": 0,
+        "excludeFromMarket": true
+    },
+    "/Lotus/Upgrades/Skins/Liset/PraghasaHoodOrnament": {
+        "name": "/Lotus/Language/ShipDecorations/HoodOrnament_PraghasaName",
+        "description": "/Lotus/Language/ShipDecorations/HoodOrnament_PraghasaDesc",
+        "icon": "/Lotus/Interface/Icons/StoreIcons/PlayerShip/Railjack/HoodOrnament/PraghasaHoodOrnament.png",
+        "base": "/Lotus/Types/Items/ShipAttachmentItem",
+        "codexSecret": false,
         "platinumCost": 0,
         "excludeFromMarket": true
     },
