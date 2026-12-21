@@ -965,6 +965,7 @@ export interface IUpgrade {
         isAdvancedTrait?: boolean;
         buffRestrictions?: readonly string[];
         curseRestrictions?: readonly string[];
+        compatibilityTags?: readonly string[];
         upgradeValues: readonly {
             value: number;
             locTag?: string;
